@@ -2024,10 +2024,17 @@ html[data-theme=dark] body::before, html[data-theme=dark] body::after {
 .collab-map {
   margin: 0 0 1.5rem;
 }
-.collab-map img {
+.collab-map svg {
   width: 100%;
   height: auto;
   display: block;
+}
+.collab-map circle {
+  cursor: pointer;
+  transition: fill-opacity 0.15s;
+}
+.collab-map circle:hover {
+  fill-opacity: 1;
 }
 .collab-map figcaption {
   margin-top: 0.5rem;

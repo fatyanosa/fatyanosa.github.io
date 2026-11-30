@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build assets/img/collab-map.svg: world map of research collaborations.
+"""Build _includes/collab-map.svg: world map of research collaborations.
 
 Data: the public network-map JSON behind the UB Scholar profile's
 "Collaborations" map. Land: Natural Earth via world-atlas (topojson).
@@ -9,7 +9,7 @@ import json, math, urllib.request
 
 SCHOLAR = "https://scholar.ub.ac.id/en/persons/tirana-noor-fatyanosa/network-map-json/"
 ATLAS = "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
-OUT = "assets/img/collab-map.svg"
+OUT = "_includes/collab-map.svg"  # inlined in the page so hover tooltips work
 HOME = (-7.98, 112.63)  # Malang
 W = 1000
 LAT_MIN, LAT_MAX = -58.0, 82.0
