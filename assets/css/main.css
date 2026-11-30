@@ -2021,5 +2021,18 @@ html[data-theme=dark] body::before, html[data-theme=dark] body::after {
     justify-content: center;
   }
 }
+.collab-map {
+  margin: 0 0 1.5rem;
+}
+.collab-map img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.collab-map figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
 
 /*# sourceMappingURL=main.css.map */
