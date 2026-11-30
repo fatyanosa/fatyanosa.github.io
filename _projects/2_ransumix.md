@@ -6,6 +6,7 @@ img: assets/img/projects/ransumix.svg
 website: https://ransumix.fatyanosa.com/
 importance: 2
 category: main
+hide_on_about: true  # still listed on /projects/, hidden from the home page
 tags: [Optimization, Evolution Strategies, Agriculture]
 ---
 

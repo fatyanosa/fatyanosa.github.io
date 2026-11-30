@@ -86,7 +86,7 @@ layout: default
             <h2><a href="{{ '/projects/' | relative_url }}" style="color: inherit;">main projects</a></h2>
             <div class="projects">
               <div class="grid">
-                {%- assign main_projects = site.projects | where: "category", "main" | sort: "importance" -%}
+                {%- assign main_projects = site.projects | where: "category", "main" | where_exp: "p", "p.hide_on_about != true" | sort: "importance" -%}
                 {%- for project in main_projects -%}
                   {% include projects.html %}
                 {%- endfor %}
