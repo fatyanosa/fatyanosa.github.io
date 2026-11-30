@@ -783,3 +783,14 @@ html[data-theme='dark'] body::before, html[data-theme='dark'] body::after { opac
     .profile-links { justify-content: center; }
   }
 }
+
+// Collaboration map on the home page
+.collab-map {
+  margin: 0 0 1.5rem;
+  img { width: 100%; height: auto; display: block; }
+  figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+}
