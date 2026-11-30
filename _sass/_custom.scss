@@ -787,7 +787,9 @@ html[data-theme='dark'] body::before, html[data-theme='dark'] body::after { opac
 // Collaboration map on the home page
 .collab-map {
   margin: 0 0 1.5rem;
-  img { width: 100%; height: auto; display: block; }
+  svg { width: 100%; height: auto; display: block; }
+  circle { cursor: pointer; transition: fill-opacity .15s; }
+  circle:hover { fill-opacity: 1; }
   figcaption {
     margin-top: 0.5rem;
     font-size: 0.85rem;

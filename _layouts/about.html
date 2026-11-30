@@ -69,11 +69,11 @@ layout: default
             </div>
           {%- endif %}
 
-          <!-- Collaboration map (assets/img/collab-map.svg, built by scripts/build_collab_map.py) -->
+          <!-- Collaboration map (_includes/collab-map.svg, built by scripts/build_collab_map.py) -->
           {% if page.collab_map -%}
             <h2>collaborations</h2>
             <figure class="collab-map">
-              <img src="{{ '/assets/img/collab-map.svg' | relative_url }}" alt="World map of my research collaborations" loading="lazy">
+              {% include collab-map.svg %}
               <figcaption>
                 Co-authors across 17 countries and territories over the last five years.
                 Source: <a href="https://scholar.ub.ac.id/en/persons/tirana-noor-fatyanosa/" target="_blank" rel="noopener">UB Scholar</a>.
