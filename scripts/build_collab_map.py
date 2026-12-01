@@ -5,9 +5,12 @@ Data: the public network-map JSON behind the UB Scholar profile's
 "Collaborations" map. Land: Natural Earth via world-atlas (topojson).
 Run:  python3 scripts/build_collab_map.py
 """
-import json, math, urllib.request
+import html, json, math, re, urllib.parse, urllib.request
 
 SCHOLAR = "https://scholar.ub.ac.id/en/persons/tirana-noor-fatyanosa/network-map-json/"
+NODE = "https://scholar.ub.ac.id/en/persons/tirana-noor-fatyanosa/network-map-json-country/"
+AUTHOR = "89359255-560c-41d9-bb17-07dbbe0afd15"  # Scholar person id
+YEARS = range(2022, 2027)  # same window as the Scholar map ("last five years")
 ATLAS = "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
 OUT = "_includes/collab-map.svg"  # inlined in the page so hover tooltips work
 HOME = (-7.98, 112.63)  # Malang
@@ -18,6 +21,26 @@ LAT_MIN, LAT_MAX = -58.0, 82.0
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     return json.load(urllib.request.urlopen(req, timeout=30))
+
+
+def orgs_for(c):
+    """Collaborating organisations (name, #outputs, id) behind one map dot."""
+    q = {"country": c["countryId"]}
+    if c["subdivisionId"]:
+        q["subdivision"] = c["subdivisionId"]
+    r = get(NODE + "?" + urllib.parse.urlencode(q))
+    out = []
+    for o in r["organisations"]:
+        m = re.search(r"<span>([^<]*)</span>", o["rendering"])
+        out.append((html.unescape(m.group(1)) if m else "?", o["familyToCounts"].get("researchoutput", 0), o["id"]))
+    return sorted(out, key=lambda t: -t[1])
+
+
+def papers_url(orgs):
+    """Scholar publication list co-authored with these organisations."""
+    q = [("externalOrganisationIds", i) for _, _, i in orgs] + [("author", AUTHOR)]
+    q += [("publicationYear", y) for y in reversed(YEARS)]
+    return "https://scholar.ub.ac.id/en/publications/?" + urllib.parse.urlencode(q)
 
 
 def merc_y(lat):
@@ -96,9 +119,16 @@ def main():
             " (No Province/Territory Affiliation Provided)", "")
         if c["subdivisionName"]:
             name += f", {c['subdivisionName']}"
-        circles.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="#1f5280" fill-opacity="0.88" '
-            f'stroke="#fff" stroke-width="1.5"><title>{name}</title></circle>')
+        orgs = orgs_for(c)
+        lines = [name] + [f"{n} ({k})" if k > 1 else n for n, k, _ in orgs[:6]]
+        if len(orgs) > 6:
+            lines.append(f"+{len(orgs) - 6} more")
+        lines.append("Click to see the papers")
+        tip = html.escape("\n".join(lines))
+        circle = (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="#1f5280" fill-opacity="0.88" '
+                  f'stroke="#fff" stroke-width="1.5"><title>{tip}</title></circle>')
+        href = html.escape(papers_url(orgs), quote=True) if orgs else None
+        circles.append(f'<a href="{href}" target="_blank" rel="noopener">{circle}</a>' if href else circle)
     hx, hy = proj(HOME[1], HOME[0])
     pin = (f'<g transform="translate({hx:.1f},{hy:.1f})"><path d="M0,0C-9,-12 -9,-22 0,-22S9,-12 0,0Z" '
            f'transform="translate(0,0)" fill="#111" stroke="#fff" stroke-width="1"/>'
