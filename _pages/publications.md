@@ -25,9 +25,61 @@ nav_order: 1
     <div><span>{{ sch.scopus.citations }}</span>citations</div>
   </div>
   {%- endif %}
+  {%- if sch.sinta %}
+  {%- assign sq = sch.sinta.quartiles -%}
+  {%- assign so = sch.sinta.output -%}
+  {%- assign qlist = "Q1,Q2,Q3,Q4,No-Q" | split: "," -%}
+  {%- assign qtotal = sq["Q1"] | plus: sq["Q2"] | plus: sq["Q3"] | plus: sq["Q4"] | plus: sq["No-Q"] -%}
+  <h3 class="stats-heading"><i class="fas fa-chart-line"></i> SINTA</h3>
+  <div class="scholar-stats">
+    <div><span>{{ sch.sinta.score_overall }}</span>SINTA score overall</div>
+    <div><span>{{ sch.sinta.score_3yr }}</span>SINTA score 3yr</div>
+  </div>
+  {%- assign rmax = so["Articles"] -%}
+  {%- if so["Conference"] > rmax %}{% assign rmax = so["Conference"] %}{% endif -%}
+  {%- if so["Others"] > rmax %}{% assign rmax = so["Others"] %}{% endif -%}
+  {%- assign r = 62.0 -%}
+  {%- assign ra = so["Articles"] | times: r | divided_by: rmax -%}
+  {%- assign rc = so["Conference"] | times: r | divided_by: rmax -%}
+  {%- assign ro = so["Others"] | times: r | divided_by: rmax -%}
+  {%- assign k = 0.866 -%}
+  <div class="sinta-charts">
+    <div class="sinta-card">
+      <div class="sinta-card-title">Article quartile</div>
+      <div class="quartile-bar" role="img" aria-label="Article quartile distribution">
+        {%- for q in qlist %}{% if sq[q] > 0 %}
+        <span class="qseg q-{{ q | downcase }}" style="flex: {{ sq[q] }}" title="{{ q }}: {{ sq[q] }}">{{ sq[q] }}</span>
+        {%- endif %}{% endfor %}
+      </div>
+      <ul class="quartile-legend">
+        {%- for q in qlist %}
+        <li><i class="qdot q-{{ q | downcase }}"></i>{{ q }} <b>{{ sq[q] }}</b></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="sinta-card">
+      <div class="sinta-card-title">Research output</div>
+      <svg class="output-radar" viewBox="0 0 240 190" role="img" aria-label="Research output radar">
+        <g transform="translate(120 100)" fill="none" stroke="var(--card-border)">
+          {%- for f in (1..3) %}{% assign s = f | divided_by: 3.0 %}
+          <polygon points="0,{{ r | times: s | times: -1 }} {{ r | times: s | times: k }},{{ r | times: s | times: 0.5 }} {{ r | times: s | times: k | times: -1 }},{{ r | times: s | times: 0.5 }}"/>
+          {%- endfor %}
+          <line x1="0" y1="0" x2="0" y2="-{{ r }}"/><line x1="0" y1="0" x2="{{ r | times: k }}" y2="{{ r | times: 0.5 }}"/><line x1="0" y1="0" x2="-{{ r | times: k }}" y2="{{ r | times: 0.5 }}"/>
+          <polygon class="radar-area" points="0,-{{ ra }} {{ rc | times: k }},{{ rc | times: 0.5 }} -{{ ro | times: k }},{{ ro | times: 0.5 }}"/>
+        </g>
+        <g class="radar-labels" font-size="11" text-anchor="middle" fill="currentColor">
+          <text x="120" y="22">Articles {{ so["Articles"] }}</text>
+          <text x="196" y="170">Conference {{ so["Conference"] }}</text>
+          <text x="44" y="170">Others {{ so["Others"] }}</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  {%- endif %}
   <p class="scholar-meta">
     <a href="{{ sch.profile_url }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar profile</a>
     {%- if sch.scopus %} &middot; <a href="{{ sch.scopus.profile_url }}" target="_blank" rel="noopener"><i class="ai ai-scopus"></i> Scopus profile</a>{% endif %}
+    {%- if sch.sinta %} &middot; <a href="{{ sch.sinta.profile_url }}" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> SINTA profile</a>{% endif %}
     &middot; last synced {{ sch.updated }}
   </p>
 

@@ -136,6 +136,37 @@ def fetch_scopus():
     return None
 
 
+def fetch_sinta():
+    """SINTA scores, article quartiles and research-output radar from the public profile."""
+    try:
+        r = requests.get(SINTA_URL, headers=HEADERS, timeout=30)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        print("SINTA fetch failed:", e)
+        return None
+    page = r.text
+    scores = dict(
+        (label, int(num))
+        for num, label in re.findall(r'<div class="pr-num">\s*(\d+)\s*</div>\s*<div class="pr-txt">([^<]+)</div>', page)
+    )
+    pie = page[page.find("getElementById('quartile-pie')"):page.find("getElementById('research-radar')")]
+    quart = {n: int(v) for v, n in re.findall(r"value:\s*(\d+),\s*name:\s*'([^']+)'", pie)}
+    radar_part = page[page.find("getElementById('research-radar')"):]
+    names = re.findall(r"name:\s*'([^']+)',\s*max:", radar_part)
+    vals = re.search(r"value:\s*\[([^\]]*)\]", radar_part)
+    radar = dict(zip(names, [int(x) for x in re.findall(r"\d+", vals.group(1))])) if vals else {}
+    if "SINTA Score Overall" not in scores or not quart or not radar:
+        print("SINTA profile layout changed; skipping SINTA block.")
+        return None
+    return {
+        "profile_url": SINTA_URL,
+        "score_overall": scores["SINTA Score Overall"],
+        "score_3yr": scores.get("SINTA Score 3Yr"),
+        "quartiles": quart,
+        "output": radar,
+    }
+
+
 def main():
     pubs, stats, start = [], {}, 0
     while True:
@@ -166,6 +197,11 @@ def main():
         for k, v in SCOPUS_MIN.items():
             scopus[k] = max(scopus.get(k, 0), v)
         data["scopus"] = scopus
+    sinta = fetch_sinta()
+    if sinta is None and OUT.exists():
+        sinta = json.loads(OUT.read_text(encoding="utf-8")).get("sinta")
+    if sinta:
+        data["sinta"] = sinta
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Wrote %d publications to %s" % (len(pubs), OUT))
 

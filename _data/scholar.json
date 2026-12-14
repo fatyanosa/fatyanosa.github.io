@@ -1,11 +1,11 @@
 {
  "user": "odb3L2UAAAAJ",
  "profile_url": "https://scholar.google.com/citations?user=odb3L2UAAAAJ&hl=en",
- "updated": "2026-11-15",
+ "updated": "2026-12-14",
  "stats": {
-  "citations": 613,
-  "h_index": 13,
-  "i10_index": 16
+  "citations": 645,
+  "h_index": 14,
+  "i10_index": 17
  },
  "cited": {
   "Fatyanosa2017": 30,
@@ -16,21 +16,21 @@
   "Aji2021": 24,
   "Fatyanosa": 25,
   "Fatyanosa2018": 13,
-  "cahyawijaya-etal-2023-nusacrowd": 219,
-  "MENDONCA2023104003": 8,
+  "cahyawijaya-etal-2023-nusacrowd": 231,
+  "MENDONCA2023104003": 9,
   "10020788": 9,
   "budiwati-etal-2021-optimize": 27,
   "aji-etal-2021-paracotta": 19,
   "Fatyanosa_Mahmudy_Marjuki_2018": 8,
   "Fatyanosa_Utaminingrum_Data_2018": 5,
   "inproceedings": 6,
-  "Pratama2025": 8,
-  "cahyawijaya2025crowdsourcecrawlgeneratecreating": 22,
-  "doi:10.4258/hir.2025.31.1.16": 6,
+  "Pratama2025": 9,
+  "cahyawijaya2025crowdsourcecrawlgeneratecreating": 23,
+  "doi:10.4258/hir.2025.31.1.16": 8,
   "hakim-etal-2025-anak": 5,
-  "10696938": 17,
+  "10696938": 19,
   "10611845": 1,
-  "FATYANOSA2024124016": 15,
+  "FATYANOSA2024124016": 17,
   "10.1007/978-3-031-48316-5_8": 0,
   "10.1145/3626641.3626923": 3,
   "Fatyanosa_2023": 7
@@ -59,6 +59,14 @@
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:3s1wT3WcHBgC"
+  },
+  {
+   "title": "An Explainable IoT-AI Framework for Environmental Forecasting and Anomaly Detection in Broiler Chicken Housing",
+   "authors": "DN Adli, TN Fatyanosa, F Al-Huda, JA Inggrida, MM Sholikin, ED Lusiana, ...",
+   "venue": "Results in Engineering, 114350",
+   "year": 2026,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:XiSMed-E-HIC"
   },
   {
    "title": "Comparative Analysis of Retrieval-Augmented Generation Performance in a Clinical Nutrition Question-Answering System",
@@ -101,6 +109,22 @@
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:M3NEmzRMIkIC"
   },
   {
+   "title": "Forensik Log Server Web: Metode Identifikasi Serangan Menggunakan Url Parsing Dan Keyword Heuristics",
+   "authors": "M Data, TN Fatyanosa",
+   "venue": "Jurnal Teknologi Informasi dan Ilmu Komputer 13 (5), 1217-1224",
+   "year": 2026,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:u9iWguZQMMsC"
+  },
+  {
+   "title": "IndoNutriQA: An Indonesian Clinical Nutrition Question Answering Benchmark",
+   "authors": "TN Fatyanosa, UD Erliana, M Data, M Nurwegiono, ET Eman, AF Aji",
+   "venue": "arXiv preprint arXiv:2610.31256",
+   "year": 2026,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:uWQEDVKXjbEC"
+  },
+  {
    "title": "Lightweight Multimodal Emotion Recognition with Intermediate Fusion for Edge Deployment",
    "authors": "D Halim, FA Bachtiar, TN Fatyanosa",
    "venue": "2026 11th International Conference on Sustainable Information Engineering …",
@@ -137,7 +161,7 @@
    "authors": "S Cahyawijaya, H Lovenia, JRA Moniz, TH Wong, MR Farhansyah, ...",
    "venue": "ACL 2025",
    "year": 2025,
-   "citations": 22,
+   "citations": 23,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:HDshCWvjkbEC"
   },
   {
@@ -145,31 +169,31 @@
    "authors": "DN Adli, TN Fatyanosa, F AlHuda, MM Sholikin, S Sugiharto",
    "venue": "Smart Agricultural Technology, 101421",
    "year": 2025,
-   "citations": 15,
+   "citations": 17,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:k_IJM867U9cC"
-  },
-  {
-   "title": "Retrieval-Augmented Generation for Indonesian Criminal Law Information Using the LLaMA Model",
-   "authors": "AZ Pratama, A Marinta, B Triyudanto, S Muhamad, TN Fatyanosa",
-   "venue": "Innovative Informatics and Artificial Intelligence Research 1 (1), 35-41",
-   "year": 2025,
-   "citations": 8,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:R3hNpaxXUhUC"
   },
   {
    "title": "A Comparative Analysis of the Impact of Data Preprocessing and Fine-Tuning Methods on Bert's Performance in Text Classification",
    "authors": "RD Purnomo, TN Fatyanosa, M Data",
    "venue": "2025 7th International Conference on Natural Language Processing (ICNLP …",
    "year": 2025,
-   "citations": 7,
+   "citations": 14,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:iH-uZ7U-co4C"
+  },
+  {
+   "title": "Retrieval-Augmented Generation for Indonesian Criminal Law Information Using the LLaMA Model",
+   "authors": "AZ Pratama, A Marinta, B Triyudanto, S Muhamad, TN Fatyanosa",
+   "venue": "Innovative Informatics and Artificial Intelligence Research 1 (1), 35-41",
+   "year": 2025,
+   "citations": 9,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:R3hNpaxXUhUC"
   },
   {
    "title": "Feature selection for hypertension risk prediction using XGBoost on single nucleotide polymorphism data",
    "authors": "L Muflikhah, TN Fatyanosa, N Widodo, RS Perdana, H Ratnawati",
    "venue": "Healthcare Informatics Research 31 (1), 16-22",
    "year": 2025,
-   "citations": 6,
+   "citations": 8,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:mB3voiENLucC"
   },
   {
@@ -273,7 +297,7 @@
    "authors": "RAF Saskoro, N Yudistira, TN Fatyanosa",
    "venue": "IEEE Access 12, 147772-147783",
    "year": 2024,
-   "citations": 17,
+   "citations": 19,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:7PzlFSSx8tAC"
   },
   {
@@ -281,7 +305,7 @@
    "authors": "TN Fatyanosa, NA Firdausanti, PHN Prayoga, M Kuriu, M Aritsugi, ...",
    "venue": "Expert Systems with Applications 251 (1)",
    "year": 2024,
-   "citations": 15,
+   "citations": 17,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:mVmsd5A6BfQC"
   },
   {
@@ -289,7 +313,7 @@
    "authors": "HRK Putra, N Yudistira, TN Fatyanosa",
    "venue": "arXiv preprint arXiv:2408.16122",
    "year": 2024,
-   "citations": 13,
+   "citations": 14,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:QIV2ME_5wuYC"
   },
   {
@@ -305,7 +329,7 @@
    "authors": "I Mendonça, M Miyaura, TN Fatyanosa, D Yamaguchi, H Sakai, H Obata, ...",
    "venue": "Journal of Archaeological Science: Reports 49, 104003",
    "year": 2023,
-   "citations": 8,
+   "citations": 9,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:KlAtU1dfN6UC"
   },
   {
@@ -345,7 +369,7 @@
    "authors": "S Cahyawijaya, H Lovenia, AF Aji, GI Winata, B Wilie, R Mahendra, ...",
    "venue": "ACL 2023",
    "year": 2022,
-   "citations": 219,
+   "citations": 231,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:4TOpqqG69KYC"
   },
   {
@@ -353,7 +377,7 @@
    "authors": "S Cahyawijaya, AF Aji, H Lovenia, GI Winata, B Wilie, R Mahendra, F Koto, ...",
    "venue": "arXiv preprint arXiv:2207.10524",
    "year": 2022,
-   "citations": 15,
+   "citations": 16,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:Wp0gIr-vW9MC"
   },
   {
@@ -552,8 +576,25 @@
  "scopus": {
   "author_id": "57201530572",
   "profile_url": "https://www.scopus.com/authid/detail.uri?authorId=57201530572",
-  "documents": 35,
-  "citations": 265,
-  "h_index": 9
+  "documents": 36,
+  "citations": 283,
+  "h_index": 10
+ },
+ "sinta": {
+  "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6869872",
+  "score_overall": 961,
+  "score_3yr": 377,
+  "quartiles": {
+   "Q1": 9,
+   "Q2": 4,
+   "Q3": 5,
+   "Q4": 0,
+   "No-Q": 18
+  },
+  "output": {
+   "Articles": 16,
+   "Conference": 19,
+   "Others": 1
+  }
  }
 }
