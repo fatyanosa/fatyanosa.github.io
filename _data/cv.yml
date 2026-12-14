@@ -14,23 +14,12 @@
     - title: Doctor of Philosophy (PhD), Computer Science
       institution: Kumamoto University
       year: 2021
-      description:
-        - Completing education within 3 years with GPA 3.96.
-        # - Description 2.
-        # - title: Description 3.
-        #   contents:
-        #     - Sub-description 1.
-        #     - Sub-description 2.
     - title: Master's Degree, Computer Science
       institution: Universitas Brawijaya
       year: 2017
-      description:
-        - Completing education within 1.5 years with GPA 3.80.
     - title: Bachelor's Degree, Computer Science
       institution: Universitas Brawijaya
       year: 2013
-      description:
-        - Completing education within 4.5 years with GPA 3.43.
 
 - title: Experience
   type: time_table
