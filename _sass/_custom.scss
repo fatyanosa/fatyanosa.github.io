@@ -811,24 +811,29 @@ html[data-theme='dark'] body::before, html[data-theme='dark'] body::after { opac
   }
   .sinta-card-title { font-size: 0.85rem; font-weight: 600; color: var(--global-text-color-light); margin-bottom: 0.6rem; }
 
-  .quartile-bar {
-    display: flex;
-    height: 1.7rem;
-    border-radius: 8px;
-    overflow: hidden;
-    .qseg { display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; color: #fff; min-width: 1.4rem; }
+  .quartile-pie {
+    width: 9rem;
+    height: 9rem;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 2px solid var(--global-bg-color);
   }
   .quartile-legend {
-    display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 0.9rem;
     list-style: none; margin: 0.7rem 0 0; padding: 0;
     font-size: 0.8rem; color: var(--global-text-color-light);
   }
   .qdot { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; margin-right: 0.3rem; }
-  .q-q1 { background: #2e7d32; }
-  .q-q2 { background: #1976d2; }
-  .q-q3 { background: #f9a825; }
-  .q-q4 { background: #e65100; }
-  .q-no-q { background: #8a8f98; }
+  --q1: #2e7d32;
+  --q2: #1976d2;
+  --q3: #f9a825;
+  --q4: #e65100;
+  --no-q: #8a8f98;
+  .q-q1 { background: var(--q1); }
+  .q-q2 { background: var(--q2); }
+  .q-q3 { background: var(--q3); }
+  .q-q4 { background: var(--q4); }
+  .q-no-q { background: var(--no-q); }
 
   .output-radar { display: block; width: 100%; max-width: 280px; margin: 0 auto; color: var(--global-text-color); }
   .radar-area { fill: color-mix(in srgb, var(--global-theme-color) 30%, transparent); stroke: var(--global-theme-color); stroke-width: 2; }

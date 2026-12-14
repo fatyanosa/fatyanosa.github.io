@@ -46,11 +46,16 @@ nav_order: 1
   <div class="sinta-charts">
     <div class="sinta-card">
       <div class="sinta-card-title">Article quartile</div>
-      <div class="quartile-bar" role="img" aria-label="Article quartile distribution">
+      {%- assign cum = 0.0 -%}
+      {%- capture pie_stops -%}
         {%- for q in qlist %}{% if sq[q] > 0 %}
-        <span class="qseg q-{{ q | downcase }}" style="flex: {{ sq[q] }}" title="{{ q }}: {{ sq[q] }}">{{ sq[q] }}</span>
-        {%- endif %}{% endfor %}
-      </div>
+          {%- assign start = cum | times: 100.0 | divided_by: qtotal -%}
+          {%- assign cum = cum | plus: sq[q] -%}
+          {%- assign end = cum | times: 100.0 | divided_by: qtotal -%}
+          {%- unless forloop.first %}, {% endunless %}var(--{{ q | downcase }}) {{ start }}% {{ end }}%
+        {%- endif %}{% endfor -%}
+      {%- endcapture -%}
+      <div class="quartile-pie" role="img" aria-label="Article quartile distribution" style="background: conic-gradient({{ pie_stops }})"></div>
       <ul class="quartile-legend">
         {%- for q in qlist %}
         <li><i class="qdot q-{{ q | downcase }}"></i>{{ q }} <b>{{ sq[q] }}</b></li>
