@@ -72,6 +72,18 @@
     - /assets/img/activity/certs/aitf-tutor-2026-certificate.jpg
 
 - date: 2026-12-17
+  type: Collaboration
+  title: Awarding Pertamina Camp 2026
+  place: FILKOM, Universitas Brawijaya, Malang
+  description: >-
+    Joined the awarding of Pertamina Camp 2026, where FILKOM UB and Pertamina Patra Niaga
+    recognized students' digital solutions.
+  photos:
+    - /assets/img/activity/photos/pertamina-camp-2026-awarding.jpg
+  link: https://filkom.ub.ac.id/2026/12/17/filkom-ub-dan-pertamina-patra-niaga-apresiasi-solusi-digital-mahasiswa-di-awarding-pertamina-camp-2026/
+  link_text: Read on FILKOM UB
+
+- date: 2026-12-17
   type: Workshop
   title: Demo Day and Graduation, AITF 2026 (UB Batch 2)
   place: Auditorium Algoritma, Gedung G Lt. 2, FILKOM, Universitas Brawijaya, Malang
