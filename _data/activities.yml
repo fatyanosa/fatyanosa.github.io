@@ -204,8 +204,13 @@
   photos:
     - /assets/img/activity/photos/aitf-2026-5.jpg
     - /assets/img/activity/photos/aitf-2026-4.jpg
+    - /assets/img/activity/photos/aitf-2026-workshop1-group.jpg
+    - /assets/img/activity/photos/aitf-2026-workshop1-team.jpg
   link: https://prasetya.ub.ac.id/filkom-ub-perkuat-talenta-ai-melalui-aitf-2026/
   link_text: Read on UB Prasetya
+  links:
+    - url: https://bpsdm.komdigi.go.id/upt/surabaya/berita-workshop-1-aitf-batch-2-universitas-brawijaya-x-komdigi-dorong-pengembangan-5-184
+      text: Read on BPSDM Komdigi
 
 - date: 2026-08-19
   type: Lecture
