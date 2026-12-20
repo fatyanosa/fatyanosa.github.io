@@ -47,6 +47,17 @@
     - /assets/img/activity/certs/bnsp-internalization-2026-certificate.jpg
     - /assets/img/activity/certs/bnsp-internalization-2026-materials.jpg
 
+- date: 2026-11-30
+  type: Certification
+  title: Gemini Academy for Higher Education 2026, Fellow
+  place: Google for Education and REFO, Jakarta
+  description: >-
+    Participated as a fellow in the 3-hour training "Pemanfaatan Gemini dan Gemini Notebook"
+    (Using Gemini and Gemini Notebook) as part of the Gemini Academy for Higher Education 2026,
+    organized by Google for Education in collaboration with REFO.
+  photos:
+    - /assets/img/activity/certs/gemini-academy-2026-certificate.jpg
+
 - date: 2026-03-16
   type: Evaluator
   title: Evaluator, Bootcamp LKS SMK 2026, Artificial Intelligence
@@ -196,6 +207,7 @@
     Tinggi* (Google AI for Higher Education) course (13 May 2026).
   photos:
     - /assets/img/activity/certs/gemini-faculty-2026-certificate.jpg
+    - /assets/img/activity/certs/gemini-faculty-2026-certificate-id.jpg
     - /assets/img/activity/certs/gemini-faculty-2026-genai-course.jpg
     - /assets/img/activity/certs/gemini-faculty-2026-ai-higher-ed.jpg
 
