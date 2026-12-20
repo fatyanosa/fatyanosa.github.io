@@ -89,9 +89,18 @@
   place: Auditorium Algoritma, Gedung G Lt. 2, FILKOM, Universitas Brawijaya, Malang
   description: >-
     Attended the awarding of Pertamina Camp 2026 as a faculty supervisor (*Dosen Pembimbing*),
-    where FILKOM UB and Pertamina Patra Niaga recognized students' digital solutions.
+    where FILKOM UB and Pertamina Patra Niaga recognized students' digital solutions. In the
+    program, 10 student teams worked on procurement challenges at PT Pertamina Patra Niaga
+    Regional Kalimantan and built 10 AI-based solutions. I supervised team **Calon Komisaris**,
+    whose product is **SIGAP** (*Sistem Informasi Gabungan Automasi Pengadaan*), an AI-based
+    platform for tender bid evaluation with page-level traceable evidence, from criteria
+    extraction to the draft of the official minutes (*Berita Acara*), under the principle
+    that AI proposes and humans decide. The booklet pages below show the team list and the product.
   photos:
     - /assets/img/activity/photos/pertamina-camp-2026-awarding.jpg
+    - /assets/img/activity/photos/pertamina-camp-2026-booklet-teams.jpg
+    - /assets/img/activity/photos/pertamina-camp-2026-booklet-sigap-1.jpg
+    - /assets/img/activity/photos/pertamina-camp-2026-booklet-sigap-2.jpg
   link: https://filkom.ub.ac.id/2026/12/17/filkom-ub-dan-pertamina-patra-niaga-apresiasi-solusi-digital-mahasiswa-di-awarding-pertamina-camp-2026/
   link_text: Read on FILKOM UB
 
