@@ -58,6 +58,32 @@
   photos:
     - /assets/img/activity/certs/gemini-academy-2026-certificate.jpg
 
+- date: 2026-06-30
+  type: Certification
+  title: Technical Tutor, Artificial Intelligence Talent Factory (AITF) 2026
+  place: Pusat Pengembangan Talenta Digital, BPSDM Komdigi
+  description: >-
+    Received a certificate of appreciation (*Sertifikat Penghargaan*) as a **Technical Tutor** of the
+    Artificial Intelligence Talent Factory (AITF) 2026 program, for providing mentoring, strengthening
+    technical understanding, and facilitating the learning and use-case development process from
+    February to June 2026. The program is organized by the Digital Talent Development Center,
+    Human Resources Development Agency of the Ministry of Communication and Digital Affairs (Komdigi).
+  photos:
+    - /assets/img/activity/certs/aitf-tutor-2026-certificate.jpg
+
+- date: 2026-06-30
+  type: Workshop
+  title: Demo Day and Graduation, AITF 2026 (UB Batch 1)
+  place: Universitas Brawijaya, Malang
+  description: >-
+    Joined the Demo Day and Graduation of the Artificial Intelligence Talent Factory (AITF) 2026,
+    Batch 1, held by the Ministry of Communication and Digital Affairs (Komdigi) with Universitas
+    Brawijaya, Institut Teknologi Sepuluh Nopember, and Universitas Gadjah Mada.
+  photos:
+    - /assets/img/activity/photos/aitf-2026-workshop3.jpg
+  link: https://portal.komdigi.go.id/kanal-publik/berita-kini/dukung-pembelajaran-di-178-sekolah-rakyat-komdigi-dan-universitas-brawijaya-kembangkan-solusi-ai
+  link_text: Read the Komdigi news
+
 - date: 2026-03-16
   type: Evaluator
   title: Evaluator, Bootcamp LKS SMK 2026, Artificial Intelligence
