@@ -1,11 +1,11 @@
 {
  "user": "odb3L2UAAAAJ",
  "profile_url": "https://scholar.google.com/citations?user=odb3L2UAAAAJ&hl=en",
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "stats": {
-  "citations": 645,
+  "citations": 653,
   "h_index": 14,
-  "i10_index": 17
+  "i10_index": 18
  },
  "cited": {
   "Fatyanosa2017": 30,
@@ -16,7 +16,7 @@
   "Aji2021": 24,
   "Fatyanosa": 25,
   "Fatyanosa2018": 13,
-  "cahyawijaya-etal-2023-nusacrowd": 231,
+  "cahyawijaya-etal-2023-nusacrowd": 234,
   "MENDONCA2023104003": 9,
   "10020788": 9,
   "budiwati-etal-2021-optimize": 27,
@@ -24,9 +24,9 @@
   "Fatyanosa_Mahmudy_Marjuki_2018": 8,
   "Fatyanosa_Utaminingrum_Data_2018": 5,
   "inproceedings": 6,
-  "Pratama2025": 9,
-  "cahyawijaya2025crowdsourcecrawlgeneratecreating": 23,
-  "doi:10.4258/hir.2025.31.1.16": 8,
+  "Pratama2025": 10,
+  "cahyawijaya2025crowdsourcecrawlgeneratecreating": 24,
+  "doi:10.4258/hir.2025.31.1.16": 9,
   "hakim-etal-2025-anak": 5,
   "10696938": 19,
   "10611845": 1,
@@ -36,6 +36,14 @@
   "Fatyanosa_2023": 7
  },
  "publications": [
+  {
+   "title": "wltk: A BusyBox-Style Toolkit for the Forensic Analysis of Web Server Access Logs",
+   "authors": "M Data, TN Fatyanosa, FA Bakhtiar",
+   "venue": "Computer Journal 5 (1), 190-206",
+   "year": 2027,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:Tiz5es2fbqcC"
+  },
   {
    "title": "A Comparative Study of Fine-Tuned Pretrained BERT Models for Host-Based Intrusion Detection Using the ADFA-LD Dataset",
    "authors": "SZR Akmal, TN Fatyanosa, M Data",
@@ -78,7 +86,7 @@
   },
   {
    "title": "Comparison of Prompt Variations on Poetry Quality Using a Fine-Tuned GPT-2 Model",
-   "authors": "IWI Zenatmaja¹, TN Fatyanosa¹, P Zulvarina¹",
+   "authors": "IWI Zenatmaja, TN Fatyanosa, P Zulvarina",
    "venue": "Springer Nature",
    "year": 2026,
    "citations": 0,
@@ -107,6 +115,14 @@
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:M3NEmzRMIkIC"
+  },
+  {
+   "title": "Empirical Comparative Study of Loss Functions for Graph Neural Networks in Fraud Detection",
+   "authors": "C Dewi, TN Fatyanosa, PCY Yudhistira, IN Sari, RJ Haniyah",
+   "venue": "2026 13th International Conference on Information Technology, Computer, and …",
+   "year": 2026,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:WbkHhVStYXYC"
   },
   {
    "title": "Forensik Log Server Web: Metode Identifikasi Serangan Menggunakan Url Parsing Dan Keyword Heuristics",
@@ -161,15 +177,15 @@
    "authors": "S Cahyawijaya, H Lovenia, JRA Moniz, TH Wong, MR Farhansyah, ...",
    "venue": "ACL 2025",
    "year": 2025,
-   "citations": 23,
+   "citations": 24,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:HDshCWvjkbEC"
   },
   {
    "title": "Modelling the growth performance and thermal environment of broiler chicken houses via different machine learning algorithms assisted by a customized Internet of Things",
-   "authors": "DN Adli, TN Fatyanosa, F AlHuda, MM Sholikin, S Sugiharto",
-   "venue": "Smart Agricultural Technology, 101421",
+   "authors": "DN Adli, TN Fatyanosa, F Al Huda, MM Sholikin, S Sugiharto",
+   "venue": "Smart Agricultural Technology 12, 101421",
    "year": 2025,
-   "citations": 17,
+   "citations": 18,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:k_IJM867U9cC"
   },
   {
@@ -185,7 +201,7 @@
    "authors": "AZ Pratama, A Marinta, B Triyudanto, S Muhamad, TN Fatyanosa",
    "venue": "Innovative Informatics and Artificial Intelligence Research 1 (1), 35-41",
    "year": 2025,
-   "citations": 9,
+   "citations": 10,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:R3hNpaxXUhUC"
   },
   {
@@ -193,7 +209,7 @@
    "authors": "L Muflikhah, TN Fatyanosa, N Widodo, RS Perdana, H Ratnawati",
    "venue": "Healthcare Informatics Research 31 (1), 16-22",
    "year": 2025,
-   "citations": 8,
+   "citations": 9,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:mB3voiENLucC"
   },
   {
@@ -209,7 +225,7 @@
    "authors": "F Hilmi, K Taqiyassar, NRP Pratama, SC Kusuma, HR Nurwachid, ...",
    "venue": "Jurnal Teknologi Informasi dan Ilmu Komputer 12 (4), 875-884",
    "year": 2025,
-   "citations": 2,
+   "citations": 3,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:isC4tDSrTZIC"
   },
   {
@@ -325,6 +341,14 @@
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:9ZlFYXVOiuMC"
   },
   {
+   "title": "NusaCrowd: Open source initiative for Indonesian NLP resources",
+   "authors": "S Cahyawijaya, H Lovenia, AF Aji, GI Winata, B Wilie, R Mahendra, ...",
+   "venue": "ACL 2023",
+   "year": 2023,
+   "citations": 234,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:4TOpqqG69KYC"
+  },
+  {
    "title": "Classification of unexposed potsherd cavities by using deep learning",
    "authors": "I Mendonça, M Miyaura, TN Fatyanosa, D Yamaguchi, H Sakai, H Obata, ...",
    "venue": "Journal of Archaeological Science: Reports 49, 104003",
@@ -363,14 +387,6 @@
    "year": 2023,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:M05iB0D1s5AC"
-  },
-  {
-   "title": "NusaCrowd: Open source initiative for Indonesian NLP resources",
-   "authors": "S Cahyawijaya, H Lovenia, AF Aji, GI Winata, B Wilie, R Mahendra, ...",
-   "venue": "ACL 2023",
-   "year": 2022,
-   "citations": 231,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:4TOpqqG69KYC"
   },
   {
    "title": "Nusacrowd: A call for open and reproducible nlp research in indonesian languages",
@@ -557,6 +573,14 @@
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:2P1L_qKh6hAC"
   },
   {
+   "title": "Results in Engineering",
+   "authors": "DN Adli, TN Fatyanosa, F Al-Huda, JA Inggrida, MM Sholikin, ED Lusiana, ...",
+   "venue": "",
+   "year": null,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=odb3L2UAAAAJ&citation_for_view=odb3L2UAAAAJ:738O_yMBCRsC"
+  },
+  {
    "title": "Smart Agricultural Technology",
    "authors": "DN Adli, TN Fatyanosa, F Al Huda, MM Sholikin, S Sugiharto",
    "venue": "",
@@ -576,13 +600,13 @@
  "scopus": {
   "author_id": "57201530572",
   "profile_url": "https://www.scopus.com/authid/detail.uri?authorId=57201530572",
-  "documents": 36,
-  "citations": 283,
+  "documents": 0,
+  "citations": 0,
   "h_index": 10
  },
  "sinta": {
   "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6869872",
-  "score_overall": 961,
+  "score_overall": 962,
   "score_3yr": 377,
   "quartiles": {
    "Q1": 9,
